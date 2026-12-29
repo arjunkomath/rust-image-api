@@ -6,7 +6,7 @@ FROM rust:1.93.1 AS build
 WORKDIR /usr/src/image-api
 COPY . .
 
-RUN cargo install --path .
+RUN cargo install --path . --locked
 
 # ---------------------------------------------------
 # 2 - Deploy Stage
